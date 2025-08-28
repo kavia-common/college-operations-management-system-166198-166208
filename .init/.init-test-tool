@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/college-operations-management-system-166198-166208/college_management_frontend"
+}
